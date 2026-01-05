@@ -1,0 +1,233 @@
+@import url('https://fonts.googleapis.com/css2?family=Yesteryear&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Badeen+Display&family=Oswald:wght@200..700&family=Yesteryear&display=swap');
+
+/* Limpar as configuracoes predefinidas do css */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+/* Cabeçalho */
+header span {
+    color: white;
+    font-size: 60px;
+    font-family: "Yesteryear", cursive;
+}
+/* Estilo do cabeçalho */
+header {
+    display: flex;
+    justify-content: space-between; 
+    align-items: center;
+    background-color: #2b1e5a;
+    height: 80px;
+    padding: 0 20px;
+}
+/* Corpo do site */
+body {
+    min-height: 100%; 
+    background: linear-gradient(
+        to bottom,
+        rgba(43, 30, 90, 0.7),   
+        rgba(120, 80, 200, 0.7), 
+        rgba(255, 0, 0, 0.7)     
+    );
+    background-repeat: no-repeat;   /* evita repetir o rgb */
+    background-attachment: fixed;   /* mantém o rgb fixo ao rolar */
+    background-size: cover;         /* cobre todo o site */
+}
+/* Hero */
+.hero {
+    display: flex;
+    justify-content: space-around;
+    align-items: flex-start; 
+    width: 100%;
+    padding: 20px 0; 
+}
+
+/* Caixa da esquerda */
+.box-img {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 35%; 
+    height: 600px;
+}
+/* Imagem da hero */
+#imagem {
+    width: 400px;   
+    height: 300px;  
+    object-fit: cover; 
+}
+.box-img img {
+    width: 100%;
+    height: auto;
+    transform: scale(2.5); 
+}
+.hero-secound {
+    display: flex;
+    justify-content: space-around; 
+    align-items: center;           
+    width: 100%;
+    height: 1500px;
+}
+/* Caixa da direita*/
+.box-txt {
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: center;
+    width: 60%;
+    padding: 20px;
+    gap: 10px; /* menor gap para caber tudo */
+}
+/* Título e texto da caixa da direita */
+.box-txt p {
+    font-size: 24px;      
+    color: white;         
+    text-align: left;     
+    width: 100%;          
+    margin: 20px 0 10px 0; /* margem: topo 20px, direita 0, baixo 10px, esquerda 0 */
+    font-family: "Oswald", sans-serif; 
+}
+/* Título das sugestões */
+.sugestoes-titulo {
+    font-size: 24px;      
+    color: white;          
+    text-align: left;      
+    width: 100%;          
+    margin: 20px 0 10px 0; /* margem: topo 20px, direita 0, baixo 10px, esquerda 0 */
+    font-family: "Oswald", sans-serif; 
+}
+/* Barra de pesquisa */
+.search-bar {
+    width: 100%;
+    padding: 10px 40px 10px 40px; /* 10px topo/baixo, 40px direita,esquerda */
+    font-size: 16px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+    background-image: url('data:image/svg+xml;utf8,<svg fill="gray" height="20" viewBox="0 0 24 24" width="20" xmlns="http://www.w3.org/2000/svg"><path d="M15.5 14h-.79l-.28-.27A6.471 6.471 0 0016 9.5 6.5 6.5 0 109.5 16c1.61 0 3.09-.59 4.23-1.57l.27.28v.79l5 4.99L20.49 19l-4.99-5zM10 14a4 4 0 110-8 4 4 0 010 8z"/></svg>');
+    background-repeat: no-repeat;
+    background-position: left 10px center; 
+    background-size: 20px 20px;
+}
+/* Top 10 musicas caixa */
+.top10-container {
+    display: flex;
+    flex-direction: column; 
+    gap: 15px;              
+    padding: 0px;           
+}
+
+.top10 h2 {
+    font-size: 36px;
+    text-align: center;
+    margin-bottom: 60px; 
+    font-family: "Oswald", sans-serif;
+    color: white;
+    text-shadow:
+        1px 1px 0 black,
+       -1px -1px 0 black,
+        1px -1px 0 black,
+       -1px 1px 0 black,
+        0px 1px 0 black,
+        1px 0px 0 black,
+        0px -1px 0 black,
+       -1px 0px 0 black;
+}
+
+/* Music cards */
+.music-card {
+    width: 100%; 
+    max-width: 1450px; 
+    margin: 0 auto;    
+    padding: 0px;
+    background-color: rgba(255, 255, 255, 0.1); 
+    border: 1px solid white;
+    border-radius: 10px;
+    display: flex;
+    align-items: center; 
+    gap: 20px;         
+    box-sizing: border-box;
+}
+/* Imagem da música */
+.music-card img.music-img {
+    width: 150px; 
+    height: 150px;
+    border-radius: 10px;
+    object-fit: cover;
+    justify-content: center;
+}
+/* Informações da música */
+.music-card .music-info {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    color: white;
+}
+/* Caixa das caixas de música */
+.music-boxes {
+    display: flex;
+    justify-content: space-between;
+    width: 100%;
+    height: auto;
+    gap: 10px;
+}
+
+/* Cada caixa de música */
+.music-box {
+    display: flex;
+    flex-direction: column;   
+    justify-content: space-between;  
+    align-items: center;
+    background-color: rgba(83, 4, 123, 0.5);
+    padding: 10px;
+    border-radius: 8px;
+    width: 32%;               
+    height: 430px;            
+}
+/* Imagem da música top 10*/
+.music-box img {
+    width: 100%;
+    height: auto;            
+    border-radius: 6px;
+}
+
+/* Nome da música */
+.music-name {
+    margin: 0;               
+    font-weight: bold;
+    color: white;
+    text-align: center;
+}
+
+/* Nome do artista */
+.artista-nome {
+    margin: 0;               
+    font-size: 14px;
+    color: white;
+    text-align: center;
+}
+/* Estilo do título favorito */
+.favorito-topo {
+    font-size: 18px;
+}
+/* Limitar texto da música e artista */
+.music-name, .music-card h3,
+.artista-nome, .music-card p {
+    white-space: nowrap;       
+    overflow: hidden;          
+    text-overflow: ellipsis;   
+    max-width: 90%;            
+    display: block;
+}
+/* Rodapé */
+footer {
+    background-color: #2b1e5a; 
+    color: white;
+    text-align: center;
+    padding: 20px 0;
+    font-family: Arial, sans-serif;
+    font-size: 16px;
+    border-top: 1px solid white; 
+    margin-top: 40px; 
+}
